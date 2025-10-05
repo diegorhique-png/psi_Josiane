@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://josianevargas.com.br/sitemap.xml
